@@ -116,7 +116,7 @@ If you use these data, please cite the paper,
 }
 ```
 
-Please also cite the paper of GetGaia 2.0, the code that selected the member stars,
+Please consider also citing the paper of GetGaia 2.0, the code that selected the member stars,
 [del Pino (2026), A&A, in press; arXiv:2611.07227](https://arxiv.org/abs/2611.07227):
 
 ```bibtex
