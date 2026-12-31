@@ -74,9 +74,10 @@ the Local Group (Table A.1 of the paper), with full precision.
 | `vlos_tied_to_reference` | | False when the velocities are not tied to the zero point of the reference catalog |
 
 `tables/table_2_velocity_dispersions.csv`: velocity dispersions of Table 2 of the paper, as printed. Global values
-(`sigma_los`, `sigma_R`, `sigma_T`, `beta_pos`), values at the half-light radius from the continuous profiles
-(suffix `_Rh`, including the anisotropy from the three components, `beta_3D_Rh`) and numbers of annuli. Errors have
-the suffix `_err`, or `_err_plus` and `_err_minus` when they are asymmetric. Dispersions in km/s.
+(`sigma_los`, `sigma_R` and `sigma_T` in km/s; `sigma_R_muas_yr` and `sigma_T_muas_yr`, the same proper-motion
+dispersions in microarcseconds per year; `beta_pos`), values at the half-light radius from the continuous profiles
+(suffix `_Rh`, including the anisotropy from the three components, `beta_3D_Rh`) and numbers of annuli. Every value
+has its upper and lower errors, with the suffixes `_err_plus` and `_err_minus`.
 
 `tables/table_B2_global_fits.csv`: Table B.2 of the paper, as printed. Systemic line-of-sight velocity (`vlos_sys`,
 km/s), scale of the Gaia proper-motion errors (`f`), fraction of members with inflated errors (`epsilon`), rotation
@@ -95,6 +96,41 @@ annuli with the same effective number of stars (the points of the figure of the 
 | `n`, `neff` | | Number and effective number of stars |
 | `sigma_R`, `sigma_T`, `sigma_los` | km/s | Radial, tangential and line-of-sight velocity dispersions, with `_err` and, when only an upper limit is available, `_upper` (1 sigma) |
 | `beta_pos`, `beta_pos_err` | | Projected anisotropy, 1 - sigma_T^2 / sigma_R^2 |
+
+## Citation
+
+If you use these data, please cite the paper,
+[del Pino et al. (2026), A&A, in press; arXiv:2612.13680](https://arxiv.org/abs/2612.13680):
+
+```bibtex
+@ARTICLE{delPino2026b,
+  author        = {{del Pino}, Andr{\'e}s and {Mart{\'\i}nez-Garc{\'\i}a}, A.~M. and {Watkins}, L.~L. and
+                   {van der Marel}, R.~P. and {Arroyo-Polonio}, J.~M. and {McKinnon}, K.~A. and
+                   {Alzate-Trujillo}, J.~A.},
+  title         = "{Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions}",
+  journal       = {Astronomy \& Astrophysics},
+  year          = 2026,
+  note          = {in press},
+  archivePrefix = {arXiv},
+  eprint        = {2612.13680}
+}
+```
+
+Please also cite the paper of GetGaia 2.0, the code that selected the member stars,
+[del Pino (2026), A&A, in press; arXiv:2611.07227](https://arxiv.org/abs/2611.07227):
+
+```bibtex
+@ARTICLE{delPino2026,
+  author        = {{del Pino}, Andr{\'e}s},
+  title         = "{GetGaia 2.0: Automatic membership and systemic motions of stellar systems with Gaia}",
+  journal       = {Astronomy \& Astrophysics},
+  year          = 2026,
+  note          = {in press},
+  archivePrefix = {arXiv},
+  eprint        = {2611.07227},
+  primaryClass  = {astro-ph.GA}
+}
+```
 
 This work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia),
 processed by the Gaia Data Processing and Analysis Consortium (DPAC).
